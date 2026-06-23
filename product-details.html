@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details - Amazon Clone</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div class="loading-screen">
+    <div class="loader"></div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <!-- Top Bar -->
+    <div class="header-top">
+      <div class="container flex-between">
+        <div class="flex gap-3">
+          <span class="header-top-link" onclick="showDeliveryLocation()" style="cursor: pointer;">
+            <i class="fas fa-map-marker-alt"></i> <span id="delivery-location">Deliver to United States</span>
+          </span>
+          <span class="header-top-link">EN</span>
+        </div>
+        <div class="flex gap-3">
+          <a href="account.html" class="header-top-link">Your Account</a>
+          <a href="orders.html" class="header-top-link">Returns & Orders</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Header -->
+    <div class="header-main container flex-between">
+      <a href="index.html" class="logo">
+        <i class="fas fa-shopping-cart"></i> Shop
+      </a>
+
+      <!-- Search Box -->
+      <div class="search-box">
+        <input type="text" placeholder="Search for products...">
+        <button type="button"><i class="fas fa-search"></i></button>
+      </div>
+
+      <!-- Navigation -->
+      <nav class="header-nav">
+        <button class="theme-toggle" title="Toggle dark mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        <a href="cart.html" class="header-link cart-icon">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="cart-count" style="display: none;">0</span>
+        </a>
+        <a href="wishlist.html" class="header-link">
+          <i class="fas fa-heart"></i>
+        </a>
+        <a href="login.html" class="header-link">
+          <i class="fas fa-user"></i>
+        </a>
+      </nav>
+
+      <!-- Hamburger Menu -->
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Product Details -->
+  <main class="container" style="padding: 30px 0;">
+    <div class="product-details">
+      <!-- Image Gallery -->
+      <div class="product-gallery">
+        <div class="gallery-thumbnails" id="thumbnails">
+          <!-- Thumbnails will be loaded here -->
+        </div>
+        <img src="" alt="Product" class="gallery-main" id="gallery-main">
+      </div>
+
+      <!-- Product Info -->
+      <div class="product-info">
+        <h1 id="product-name">Product Name</h1>
+
+        <div class="product-rating-details">
+          <span class="stars" id="product-rating"></span>
+          <span id="product-reviews">0 reviews</span>
+        </div>
+
+        <div class="product-price-details" id="product-price">$0.00</div>
+        <div class="original-price-details">
+          <span id="original-price">$0.00</span>
+          <span id="discount-text">OFF</span>
+        </div>
+
+        <div class="product-description" id="product-description">
+          <!-- Description will be loaded here -->
+        </div>
+
+        <!-- Specifications -->
+        <div class="specifications">
+          <h3>Specifications</h3>
+          <table id="specifications-table">
+            <!-- Specifications will be loaded here -->
+          </table>
+        </div>
+
+        <!-- Quantity Selector -->
+        <div class="quantity-section">
+          <label for="quantity-input">Quantity:</label>
+          <div class="quantity-selector">
+            <button onclick="decreaseQuantity()">-</button>
+            <input type="number" id="quantity-input" value="1" min="1">
+            <button onclick="increaseQuantity()">+</button>
+          </div>
+        </div>
+
+        <!-- Action Buttons -->
+        <div class="action-buttons">
+          <button class="add-to-cart-btn-large" onclick="addToCartDetails()">
+            <i class="fas fa-shopping-cart"></i> Add to Cart
+          </button>
+          <button class="buy-now-btn" onclick="buyNow()">
+            <i class="fas fa-bolt"></i> Buy Now
+          </button>
+        </div>
+
+        <!-- Wishlist Toggle -->
+        <button class="wishlist-btn" id="wishlist-toggle" style="width: 100%; margin-bottom: 10px;" onclick="toggleWishlistFromDetails()">
+          <i class="far fa-heart"></i> Add to Wishlist
+        </button>
+
+        <!-- Product Features -->
+        <div style="background-color: #f9f9f9; padding: 15px; border-radius: 8px; margin-top: 20px;">
+          <div style="display: flex; gap: 10px; margin-bottom: 10px;">
+            <i class="fas fa-check" style="color: #27ae60;"></i>
+            <span>In Stock</span>
+          </div>
+          <div style="display: flex; gap: 10px; margin-bottom: 10px;">
+            <i class="fas fa-truck" style="color: #3498db;"></i>
+            <span>Free Shipping on orders over $50</span>
+          </div>
+          <div style="display: flex; gap: 10px;">
+            <i class="fas fa-undo" style="color: #e74c3c;"></i>
+            <span>30-day money-back guarantee</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Related Products -->
+    <div class="related-products">
+      <h2 class="section-title">Related Products</h2>
+      <div class="products-grid" id="related-products">
+        <!-- Related products will be loaded here -->
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-column">
+          <h4><i class="fas fa-shopping-cart"></i> Shop</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="cart.html">Cart</a></li>
+            <li><a href="wishlist.html">Wishlist</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>Customer Service</h4>
+          <ul>
+            <li><a href="info.html#help-center">Help Center</a></li>
+            <li><a href="info.html#returns">Returns</a></li>
+            <li><a href="info.html#shipping">Shipping Info</a></li>
+            <li><a href="info.html#contact">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>About Us</h4>
+          <ul>
+            <li><a href="about.html">About Developer</a></li>
+            <li><a href="info.html#privacy">Privacy Policy</a></li>
+            <li><a href="info.html#terms">Terms of Service</a></li>
+            <li><a href="info.html#careers">Careers</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>Follow Us</h4>
+          <div class="social-links">
+            <a href="https://github.com" target="_blank" title="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="https://linkedin.com" target="_blank" title="LinkedIn">
+              <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="https://twitter.com" target="_blank" title="Twitter">
+              <i class="fab fa-twitter"></i>
+            </a>
+            <a href="mailto:your.email@example.com" title="Email">
+              <i class="fas fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-credit">Designed & Developed by Abdul Waheed</div>
+        <p>© 2026 Abdul Waheed. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="js/app.js"></script>
+  <script>
+    let currentProduct = null;
+    let currentQuantity = 1;
+
+    // Get product ID from URL
+    function getProductIdFromUrl() {
+      const params = new URLSearchParams(window.location.search);
+      return parseInt(params.get('id'));
+    }
+
+    // Load product details
+    async function loadProductDetails() {
+      const productId = getProductIdFromUrl();
+      currentProduct = getProductById(productId);
+
+      if (!currentProduct) {
+        document.querySelector('main').innerHTML = '<div class="container" style="text-align: center; padding: 60px 20px;"><h2>Product not found</h2><a href="products.html" class="btn btn-primary">Back to Products</a></div>';
+        return;
+      }
+
+      // Populate product details
+      document.getElementById('product-name').textContent = currentProduct.name;
+      document.getElementById('product-rating').innerHTML = renderStars(currentProduct.rating);
+      document.getElementById('product-reviews').textContent = `${currentProduct.reviews} reviews`;
+      document.getElementById('product-price').textContent = formatCurrency(currentProduct.price);
+      document.getElementById('original-price').textContent = formatCurrency(currentProduct.originalPrice);
+      document.getElementById('discount-text').textContent = `${getDiscountPercentage(currentProduct.originalPrice, currentProduct.price)}% OFF`;
+      document.getElementById('product-description').textContent = currentProduct.description;
+
+      // Load specifications
+      const specTable = document.getElementById('specifications-table');
+      specTable.innerHTML = Object.entries(currentProduct.specifications)
+        .map(([key, value]) => `<tr><td>${key}</td><td>${value}</td></tr>`)
+        .join('');
+
+      // Create image gallery
+      createImageGallery();
+
+      // Update wishlist button
+      updateWishlistButton(productId);
+      updateWishlistDetails();
+
+      // Load related products
+      loadRelatedProducts();
+    }
+
+    // Create image gallery (multiple copies of main image for demo)
+    function createImageGallery() {
+      const thumbnailsContainer = document.getElementById('thumbnails');
+      const mainImage = document.getElementById('gallery-main');
+
+      // Create 4 thumbnail copies
+      const thumbnails = [];
+      for (let i = 0; i < 4; i++) {
+        thumbnails.push(currentProduct.image);
+      }
+
+      thumbnailsContainer.innerHTML = thumbnails.map((img, index) => `
+        <img src="${img}" alt="Thumbnail ${index + 1}" class="thumbnail ${index === 0 ? 'active' : ''}" 
+             onclick="selectThumbnail(this)" onerror="this.src='https://via.placeholder.com/80x80?text=No+Image'">
+      `).join('');
+
+      mainImage.src = currentProduct.image;
+      mainImage.onerror = function() {
+        this.src = 'https://via.placeholder.com/300x300?text=No+Image';
+      };
+    }
+
+    // Select thumbnail
+    function selectThumbnail(thumbnail) {
+      document.querySelectorAll('.thumbnail').forEach(t => t.classList.remove('active'));
+      thumbnail.classList.add('active');
+      document.getElementById('gallery-main').src = thumbnail.src;
+    }
+
+    // Quantity functions
+    function decreaseQuantity() {
+      const input = document.getElementById('quantity-input');
+      if (input.value > 1) {
+        input.value = parseInt(input.value) - 1;
+        currentQuantity = parseInt(input.value);
+      }
+    }
+
+    function increaseQuantity() {
+      const input = document.getElementById('quantity-input');
+      input.value = parseInt(input.value) + 1;
+      currentQuantity = parseInt(input.value);
+    }
+
+    // Add to cart with quantity
+    function addToCartDetails() {
+      const quantity = parseInt(document.getElementById('quantity-input').value);
+      for (let i = 0; i < quantity; i++) {
+        addToCart(currentProduct.id);
+      }
+    }
+
+    // Buy now
+    function buyNow() {
+      addToCartDetails();
+      setTimeout(() => {
+        window.location.href = 'cart.html';
+      }, 500);
+    }
+
+    // Wishlist toggle
+    function toggleWishlistFromDetails() {
+      toggleWishlist(currentProduct.id);
+      updateWishlistDetails();
+    }
+
+    function updateWishlistDetails() {
+      const button = document.getElementById('wishlist-toggle');
+      if (isInWishlist(currentProduct.id)) {
+        button.classList.add('active');
+        button.innerHTML = '<i class="fas fa-heart"></i> Remove from Wishlist';
+      } else {
+        button.classList.remove('active');
+        button.innerHTML = '<i class="far fa-heart"></i> Add to Wishlist';
+      }
+    }
+
+    // Load related products
+    function loadRelatedProducts() {
+      const relatedContainer = document.getElementById('related-products');
+      const relatedProducts = products
+        .filter(p => p.category === currentProduct.category && p.id !== currentProduct.id)
+        .slice(0, 4);
+
+      if (relatedProducts.length === 0) {
+        relatedContainer.innerHTML = '<p>No related products found</p>';
+        return;
+      }
+
+      relatedContainer.innerHTML = relatedProducts.map(product => `
+        <div class="product-card">
+          <img src="${product.image}" alt="${product.name}" class="product-image" onerror="this.src='https://via.placeholder.com/300x300?text=No+Image'">
+          <h3 class="product-name">${product.name}</h3>
+          <div class="product-rating">
+            <span class="stars">${renderStars(product.rating)}</span>
+            <span class="review-count">${product.reviews} reviews</span>
+          </div>
+          <div class="product-price">
+            <span class="price">${formatCurrency(product.price)}</span>
+            <span class="original-price">${formatCurrency(product.originalPrice)}</span>
+            <span class="discount">${getDiscountPercentage(product.originalPrice, product.price)}% OFF</span>
+          </div>
+          <div class="product-actions">
+            <button class="add-to-cart-btn" onclick="addToCart(${product.id})">Add to Cart</button>
+            <button class="wishlist-btn" data-product-id="${product.id}" onclick="toggleWishlist(${product.id})">
+              <i class="fa${isInWishlist(product.id) ? 's' : 'r'} fa-heart"></i>
+            </button>
+          </div>
+        </div>
+      `).join('');
+    }
+
+    // Load when products are ready
+    const checkProducts = setInterval(() => {
+      if (products.length > 0) {
+        loadProductDetails();
+        clearInterval(checkProducts);
+      }
+    }, 100);
+  </script>
+</body>
+</html>

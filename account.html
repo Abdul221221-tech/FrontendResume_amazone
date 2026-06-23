@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Account - Amazon Clone</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div class="loading-screen">
+    <div class="loader"></div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <!-- Top Bar -->
+    <div class="header-top">
+      <div class="container flex-between">
+        <div class="flex gap-3">
+          <span class="header-top-link" onclick="showDeliveryLocation()" style="cursor: pointer;">
+            <i class="fas fa-map-marker-alt"></i> <span id="delivery-location">Deliver to United States</span>
+          </span>
+          <span class="header-top-link">EN</span>
+        </div>
+        <div class="flex gap-3">
+          <a href="account.html" class="header-top-link">Your Account</a>
+          <a href="orders.html" class="header-top-link">Returns & Orders</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Header -->
+    <div class="header-main container flex-between">
+      <a href="index.html" class="logo">
+        <i class="fas fa-shopping-cart"></i> Shop
+      </a>
+
+      <!-- Search Box -->
+      <div class="search-box">
+        <input type="text" placeholder="Search for products...">
+        <button type="button"><i class="fas fa-search"></i></button>
+      </div>
+
+      <!-- Navigation -->
+      <nav class="header-nav">
+        <button class="theme-toggle" title="Toggle dark mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        <a href="cart.html" class="header-link cart-icon">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="cart-count" style="display: none;">0</span>
+        </a>
+        <a href="wishlist.html" class="header-link">
+          <i class="fas fa-heart"></i>
+        </a>
+        <a href="login.html" class="header-link">
+          <i class="fas fa-user"></i>
+        </a>
+      </nav>
+
+      <!-- Hamburger Menu -->
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Account Content -->
+  <main class="container" style="padding: 40px 0;">
+    <h1 style="margin-bottom: 30px;">My Account</h1>
+
+    <div style="display: grid; grid-template-columns: 300px 1fr; gap: 30px;">
+      <!-- Sidebar -->
+      <aside style="background-color: white; border: 1px solid var(--border-color); border-radius: 8px; padding: 20px; height: fit-content;">
+        <div style="text-align: center; margin-bottom: 20px;">
+          <div style="width: 80px; height: 80px; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); border-radius: 50%; margin: 0 auto 15px; display: flex; align-items: center; justify-content: center; color: white; font-size: 32px;">
+            <i class="fas fa-user"></i>
+          </div>
+          <h3 id="account-name" style="margin-bottom: 5px;">Guest User</h3>
+          <p id="account-email" style="color: var(--text-light); font-size: 13px;">Not logged in</p>
+        </div>
+
+        <nav style="display: flex; flex-direction: column; gap: 10px;">
+          <a href="account.html" class="btn btn-secondary" style="text-align: left; background-color: var(--accent-orange); color: white; border-color: var(--accent-orange);">
+            <i class="fas fa-user"></i> My Profile
+          </a>
+          <a href="orders.html" class="btn btn-secondary" style="text-align: left;">
+            <i class="fas fa-box"></i> My Orders
+          </a>
+          <a href="wishlist.html" class="btn btn-secondary" style="text-align: left;">
+            <i class="fas fa-heart"></i> Wishlist
+          </a>
+          <button class="btn btn-secondary" style="text-align: left; cursor: pointer;" onclick="logout()">
+            <i class="fas fa-sign-out-alt"></i> Logout
+          </button>
+        </nav>
+      </aside>
+
+      <!-- Main Content -->
+      <div>
+        <!-- Personal Information -->
+        <div style="background-color: white; border: 1px solid var(--border-color); border-radius: 8px; padding: 30px; margin-bottom: 20px; box-shadow: var(--shadow);">
+          <h2 style="margin-bottom: 20px; display: flex; align-items: center; gap: 10px;">
+            <i class="fas fa-user-circle" style="color: var(--accent-orange);"></i>
+            Personal Information
+          </h2>
+
+          <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+            <div class="form-group">
+              <label>First Name</label>
+              <input type="text" id="first-name-input" value="Abdul" placeholder="First Name">
+            </div>
+            <div class="form-group">
+              <label>Last Name</label>
+              <input type="text" id="last-name-input" value="Waheed" placeholder="Last Name">
+            </div>
+            <div class="form-group">
+              <label>Email Address</label>
+              <input type="email" id="email-input" value="abdul@example.com" placeholder="Email">
+            </div>
+            <div class="form-group">
+              <label>Phone Number</label>
+              <input type="tel" id="phone-input" value="+1 (234) 567-8900" placeholder="Phone">
+            </div>
+          </div>
+
+          <button class="btn btn-primary" style="margin-top: 20px;" onclick="updateProfile()">
+            <i class="fas fa-save"></i> Update Profile
+          </button>
+        </div>
+
+        <!-- Delivery Addresses -->
+        <div style="background-color: white; border: 1px solid var(--border-color); border-radius: 8px; padding: 30px; margin-bottom: 20px; box-shadow: var(--shadow);">
+          <h2 style="margin-bottom: 20px; display: flex; align-items: center; gap: 10px;">
+            <i class="fas fa-map-marker-alt" style="color: var(--accent-orange);"></i>
+            Delivery Addresses
+          </h2>
+
+          <div id="addresses-list" style="display: grid; gap: 15px; margin-bottom: 20px;">
+            <!-- Addresses will be dynamically loaded here -->
+          </div>
+
+          <button class="btn btn-secondary" onclick="openAddAddressForm()" style="width: 100%; padding: 12px;">
+            <i class="fas fa-plus"></i> Add New Address
+          </button>
+        </div>
+
+        <!-- Security & Privacy -->
+        <div style="background-color: white; border: 1px solid var(--border-color); border-radius: 8px; padding: 30px; box-shadow: var(--shadow);">
+          <h2 style="margin-bottom: 20px; display: flex; align-items: center; gap: 10px;">
+            <i class="fas fa-lock" style="color: var(--accent-orange);"></i>
+            Security & Privacy
+          </h2>
+
+          <div style="display: flex; justify-content: space-between; align-items: center; padding: 15px 0; border-bottom: 1px solid var(--border-color);">
+            <div>
+              <h4 style="margin: 0; margin-bottom: 5px;">Password</h4>
+              <p style="margin: 0; color: var(--text-light); font-size: 13px;">Change your password regularly</p>
+            </div>
+            <button class="btn btn-secondary" style="padding: 8px 16px; font-size: 12px;" onclick="changePassword()">
+              <i class="fas fa-key"></i> Change
+            </button>
+          </div>
+
+          <div style="display: flex; justify-content: space-between; align-items: center; padding: 15px 0;">
+            <div>
+              <h4 style="margin: 0; margin-bottom: 5px;">Two-Factor Authentication</h4>
+              <p style="margin: 0; color: var(--text-light); font-size: 13px;">Secure your account with 2FA</p>
+            </div>
+            <button class="btn btn-secondary" style="padding: 8px 16px; font-size: 12px;" onclick="enable2FA()">
+              <i class="fas fa-shield-alt"></i> Enable
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-column">
+          <h4><i class="fas fa-shopping-cart"></i> Shop</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="cart.html">Cart</a></li>
+            <li><a href="wishlist.html">Wishlist</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>Customer Service</h4>
+          <ul>
+            <li><a href="info.html#help-center">Help Center</a></li>
+            <li><a href="info.html#returns">Returns</a></li>
+            <li><a href="info.html#shipping">Shipping Info</a></li>
+            <li><a href="info.html#contact">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>About Us</h4>
+          <ul>
+            <li><a href="about.html">About Developer</a></li>
+            <li><a href="info.html#privacy">Privacy Policy</a></li>
+            <li><a href="info.html#terms">Terms of Service</a></li>
+            <li><a href="info.html#careers">Careers</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>Follow Us</h4>
+          <div class="social-links">
+            <a href="https://github.com" target="_blank" title="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="https://linkedin.com" target="_blank" title="LinkedIn">
+              <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="https://twitter.com" target="_blank" title="Twitter">
+              <i class="fab fa-twitter"></i>
+            </a>
+            <a href="mailto:your.email@example.com" title="Email">
+              <i class="fas fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-credit">Designed & Developed by Abdul Waheed</div>
+        <p>© 2026 Abdul Waheed. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="js/app.js"></script>
+  <script>
+    // Load user account info
+    function loadAccountInfo() {
+      const firstName = localStorage.getItem('userFirstName') || 'Guest';
+      const lastName = localStorage.getItem('userLastName') || 'User';
+      const email = localStorage.getItem('userEmail') || 'not@logged.in';
+      const phone = localStorage.getItem('userPhone') || '';
+
+      document.getElementById('account-name').textContent = firstName + ' ' + lastName;
+      document.getElementById('account-email').textContent = email;
+
+      // Fill form fields with saved data
+      document.getElementById('first-name-input').value = firstName;
+      document.getElementById('last-name-input').value = lastName;
+      document.getElementById('email-input').value = email;
+      document.getElementById('phone-input').value = phone;
+
+      loadAddresses();
+    }
+
+    // Load addresses from localStorage
+    function loadAddresses() {
+      const addressList = document.getElementById('addresses-list');
+      const addresses = JSON.parse(localStorage.getItem('userAddresses') || '[]');
+      
+      addressList.innerHTML = '';
+      
+      if (addresses.length === 0) {
+        addressList.innerHTML = '<div style="text-align: center; padding: 20px; color: var(--text-light);"><i class="fas fa-map-marker-alt" style="font-size: 24px; margin-bottom: 10px; display: block;"></i>No addresses added yet. Add one to get started.</div>';
+      } else {
+        addresses.forEach((addr, index) => {
+          const addressCard = document.createElement('div');
+          addressCard.style.cssText = `border: 2px solid var(--accent-orange); border-radius: 8px; padding: 15px; background-color: #fff9f0;`;
+          addressCard.innerHTML = `
+            <div style="display: flex; justify-content: space-between; align-items: start; margin-bottom: 10px;">
+              <h4 style="margin: 0;">${addr.label}</h4>
+              ${index === 0 ? '<span style="background-color: var(--accent-orange); color: white; padding: 3px 10px; border-radius: 4px; font-size: 12px; font-weight: bold;">Default</span>' : ''}
+            </div>
+            <p style="margin: 0; color: var(--text-light); line-height: 1.6;">
+              ${addr.street}<br>
+              ${addr.city}, ${addr.state} ${addr.zip}<br>
+              ${addr.country}<br>
+              Phone: ${addr.phone}
+            </p>
+            <div style="margin-top: 10px; display: flex; gap: 10px;">
+              <button class="btn btn-secondary" style="padding: 6px 12px; font-size: 12px;" onclick="editAddress(${index})">
+                <i class="fas fa-edit"></i> Edit
+              </button>
+              <button class="btn btn-secondary" style="padding: 6px 12px; font-size: 12px;" onclick="deleteAddress(${index})">
+                <i class="fas fa-trash"></i> Delete
+              </button>
+            </div>
+          `;
+          addressList.appendChild(addressCard);
+        });
+      }
+    }
+
+    // Update profile
+    function updateProfile() {
+      const firstName = document.getElementById('first-name-input').value;
+      const lastName = document.getElementById('last-name-input').value;
+      const email = document.getElementById('email-input').value;
+      const phone = document.getElementById('phone-input').value;
+
+      localStorage.setItem('userFirstName', firstName);
+      localStorage.setItem('userLastName', lastName);
+      localStorage.setItem('userEmail', email);
+      localStorage.setItem('userPhone', phone);
+      localStorage.setItem('userName', firstName + ' ' + lastName);
+
+      showToast('✅ Profile updated successfully!', 'success');
+    }
+
+    // Logout
+    function logout() {
+      localStorage.removeItem('userLoggedIn');
+      localStorage.removeItem('userName');
+      localStorage.removeItem('userEmail');
+      localStorage.removeItem('userPhone');
+      localStorage.removeItem('userFirstName');
+      localStorage.removeItem('userLastName');
+      showToast('Logged out successfully!', 'info');
+      setTimeout(() => {
+        window.location.href = 'login.html';
+      }, 1000);
+    }
+
+    // Open add address form
+    function openAddAddressForm() {
+      const modal = createAddressModal();
+      document.body.appendChild(modal);
+      modal.style.display = 'block';
+    }
+
+    // Create address modal
+    function createAddressModal() {
+      const modal = document.createElement('div');
+      modal.style.cssText = `
+        position: fixed;
+        z-index: 1000;
+        left: 0;
+        top: 0;
+        width: 100%;
+        height: 100%;
+        background-color: rgba(0, 0, 0, 0.5);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      `;
+
+      const content = document.createElement('div');
+      content.style.cssText = `
+        background-color: white;
+        padding: 30px;
+        border-radius: 8px;
+        width: 90%;
+        max-width: 500px;
+        box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+      `;
+
+      content.innerHTML = `
+        <h2 style="margin-bottom: 20px;">Add New Address</h2>
+        <div class="form-group">
+          <label>Label (e.g., Home, Work)</label>
+          <input type="text" id="addr-label" placeholder="Home" value="Home">
+        </div>
+        <div class="form-group">
+          <label>Street Address</label>
+          <input type="text" id="addr-street" placeholder="123 Main Street" required>
+        </div>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+          <div class="form-group">
+            <label>City</label>
+            <input type="text" id="addr-city" placeholder="New York" required>
+          </div>
+          <div class="form-group">
+            <label>State</label>
+            <input type="text" id="addr-state" placeholder="NY" required>
+          </div>
+        </div>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+          <div class="form-group">
+            <label>ZIP Code</label>
+            <input type="text" id="addr-zip" placeholder="10001" required>
+          </div>
+          <div class="form-group">
+            <label>Country</label>
+            <input type="text" id="addr-country" placeholder="United States" required>
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Phone</label>
+          <input type="tel" id="addr-phone" placeholder="+1 (555) 000-0000" required>
+        </div>
+        <div style="display: flex; gap: 10px;">
+          <button class="btn btn-primary" style="flex: 1;" onclick="saveAddress()">Save Address</button>
+          <button class="btn btn-secondary" style="flex: 1;" onclick="this.closest('div').parentElement.parentElement.remove()">Cancel</button>
+        </div>
+      `;
+
+      modal.appendChild(content);
+      modal.onclick = (e) => {
+        if (e.target === modal) modal.remove();
+      };
+
+      return modal;
+    }
+
+    // Save address
+    function saveAddress() {
+      const label = document.getElementById('addr-label').value || 'Home';
+      const street = document.getElementById('addr-street').value;
+      const city = document.getElementById('addr-city').value;
+      const state = document.getElementById('addr-state').value;
+      const zip = document.getElementById('addr-zip').value;
+      const country = document.getElementById('addr-country').value;
+      const phone = document.getElementById('addr-phone').value;
+
+      if (!street || !city || !state || !zip || !country || !phone) {
+        showToast('❌ Please fill all fields', 'error');
+        return;
+      }
+
+      const addresses = JSON.parse(localStorage.getItem('userAddresses') || '[]');
+      addresses.push({ label, street, city, state, zip, country, phone });
+      localStorage.setItem('userAddresses', JSON.stringify(addresses));
+
+      document.querySelector('[style*="position: fixed"]').remove();
+      loadAddresses();
+      showToast('✅ Address added successfully!', 'success');
+    }
+
+    // Edit address
+    function editAddress(id) {
+      showToast('Edit functionality coming soon', 'info');
+    }
+
+    // Delete address
+    function deleteAddress(id) {
+      if (confirm('Are you sure you want to delete this address?')) {
+        const addresses = JSON.parse(localStorage.getItem('userAddresses') || '[]');
+        addresses.splice(id, 1);
+        localStorage.setItem('userAddresses', JSON.stringify(addresses));
+        loadAddresses();
+        showToast('✅ Address deleted successfully!', 'success');
+      }
+    }
+
+    // Change password
+    function changePassword() {
+      showToast('Password change feature coming soon', 'info');
+    }
+
+    // Enable 2FA
+    function enable2FA() {
+      showToast('2FA setup will begin', 'info');
+    }
+
+    // Initialize
+    loadAccountInfo();
+  </script>
+</body>
+</html>

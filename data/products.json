@@ -1,0 +1,382 @@
+[
+  {
+    "id": 1,
+    "name": "Sony WH-1000XM5 Wireless Headphones",
+    "category": "Electronics",
+    "price": 399.99,
+    "originalPrice": 549.99,
+    "rating": 4.8,
+    "reviews": 2341,
+    "image": "https://via.placeholder.com/300x300?text=Sony+Headphones",
+    "description": "Premium noise-canceling wireless headphones with industry-leading sound quality.",
+    "inStock": true,
+    "specifications": {
+      "Battery": "40 hours",
+      "Connectivity": "Bluetooth 5.3",
+      "ANC": "Yes",
+      "Color": "Black",
+      "Weight": "250g"
+    }
+  },
+  {
+    "id": 2,
+    "name": "Apple AirPods Pro",
+    "category": "Electronics",
+    "price": 249.99,
+    "originalPrice": 349.99,
+    "rating": 4.7,
+    "reviews": 5234,
+    "image": "https://via.placeholder.com/300x300?text=Apple+AirPods",
+    "description": "Active noise-canceling earbuds with immersive sound and seamless integration with Apple devices.",
+    "inStock": true,
+    "specifications": {
+      "Battery": "30 hours with case",
+      "Connectivity": "Bluetooth 5.3",
+      "ANC": "Yes",
+      "Color": "White",
+      "Weight": "5.3g per earbud"
+    }
+  },
+  {
+    "id": 3,
+    "name": "Samsung Galaxy S24 Ultra",
+    "category": "Mobiles",
+    "price": 1299.99,
+    "originalPrice": 1599.99,
+    "rating": 4.9,
+    "reviews": 8942,
+    "image": "https://via.placeholder.com/300x300?text=Samsung+S24",
+    "description": "Flagship smartphone with cutting-edge camera, powerful processor, and stunning AMOLED display.",
+    "inStock": true,
+    "specifications": {
+      "Processor": "Snapdragon 8 Gen 3",
+      "RAM": "12GB",
+      "Storage": "256GB",
+      "Camera": "200MP main",
+      "Display": "6.8 inch AMOLED"
+    }
+  },
+  {
+    "id": 4,
+    "name": "iPhone 15 Pro Max",
+    "category": "Mobiles",
+    "price": 1199.99,
+    "originalPrice": 1399.99,
+    "rating": 4.8,
+    "reviews": 12567,
+    "image": "https://via.placeholder.com/300x300?text=iPhone+15+Pro",
+    "description": "Advanced iPhone with A17 Pro chip, pro camera system, and titanium design.",
+    "inStock": true,
+    "specifications": {
+      "Processor": "A17 Pro",
+      "RAM": "8GB",
+      "Storage": "256GB",
+      "Camera": "48MP main",
+      "Display": "6.7 inch OLED"
+    }
+  },
+  {
+    "id": 5,
+    "name": "Nike Air Force 1",
+    "category": "Fashion",
+    "price": 110.00,
+    "originalPrice": 150.00,
+    "rating": 4.6,
+    "reviews": 3421,
+    "image": "https://via.placeholder.com/300x300?text=Nike+Air+Force",
+    "description": "Classic sneaker with timeless design and exceptional comfort.",
+    "inStock": true,
+    "specifications": {
+      "Brand": "Nike",
+      "Material": "Leather",
+      "Color": "White",
+      "Size": "6-13",
+      "Weight": "380g"
+    }
+  },
+  {
+    "id": 6,
+    "name": "Adidas Ultraboost 23",
+    "category": "Fashion",
+    "price": 180.00,
+    "originalPrice": 240.00,
+    "rating": 4.7,
+    "reviews": 2156,
+    "image": "https://via.placeholder.com/300x300?text=Adidas+Ultraboost",
+    "description": "Premium running shoe with responsive cushioning and sleek design.",
+    "inStock": true,
+    "specifications": {
+      "Brand": "Adidas",
+      "Material": "Knit + Boost",
+      "Color": "Black",
+      "Size": "6-14",
+      "Weight": "290g"
+    }
+  },
+  {
+    "id": 7,
+    "name": "MacBook Pro 14-inch M3",
+    "category": "Electronics",
+    "price": 1999.99,
+    "originalPrice": 2499.99,
+    "rating": 4.9,
+    "reviews": 4567,
+    "image": "https://via.placeholder.com/300x300?text=MacBook+Pro",
+    "description": "Powerful laptop with M3 chip, stunning Liquid Retina display, and all-day battery.",
+    "inStock": true,
+    "specifications": {
+      "Processor": "Apple M3",
+      "RAM": "16GB",
+      "Storage": "512GB SSD",
+      "Display": "14-inch Liquid Retina",
+      "Battery": "18 hours"
+    }
+  },
+  {
+    "id": 8,
+    "name": "Dell XPS 15",
+    "category": "Electronics",
+    "price": 1599.99,
+    "originalPrice": 1999.99,
+    "rating": 4.7,
+    "reviews": 3234,
+    "image": "https://via.placeholder.com/300x300?text=Dell+XPS+15",
+    "description": "Premium Windows laptop with InfinityEdge display and powerful performance.",
+    "inStock": true,
+    "specifications": {
+      "Processor": "Intel Core i9",
+      "RAM": "16GB",
+      "Storage": "512GB SSD",
+      "Display": "15.6-inch FHD+",
+      "Graphics": "NVIDIA RTX 4060"
+    }
+  },
+  {
+    "id": 9,
+    "name": "LG 55-inch 4K Smart TV",
+    "category": "Home Appliances",
+    "price": 699.99,
+    "originalPrice": 999.99,
+    "rating": 4.8,
+    "reviews": 2876,
+    "image": "https://via.placeholder.com/300x300?text=LG+Smart+TV",
+    "description": "Crystal-clear 4K resolution with smart TV features and HDR support.",
+    "inStock": true,
+    "specifications": {
+      "Size": "55 inches",
+      "Resolution": "4K UHD",
+      "RefreshRate": "120Hz",
+      "SmartTV": "WebOS",
+      "HDR": "Yes"
+    }
+  },
+  {
+    "id": 10,
+    "name": "Samsung 75-inch 8K TV",
+    "category": "Home Appliances",
+    "price": 1999.99,
+    "originalPrice": 2999.99,
+    "rating": 4.9,
+    "reviews": 1234,
+    "image": "https://via.placeholder.com/300x300?text=Samsung+8K+TV",
+    "description": "Immersive 8K viewing experience with advanced quantum processor.",
+    "inStock": false,
+    "specifications": {
+      "Size": "75 inches",
+      "Resolution": "8K",
+      "RefreshRate": "120Hz",
+      "SmartTV": "Tizen",
+      "HDR": "Yes"
+    }
+  },
+  {
+    "id": 11,
+    "name": "The Great Gatsby - F. Scott Fitzgerald",
+    "category": "Books",
+    "price": 12.99,
+    "originalPrice": 18.99,
+    "rating": 4.8,
+    "reviews": 5678,
+    "image": "https://via.placeholder.com/300x300?text=Great+Gatsby",
+    "description": "Classic American novel exploring themes of wealth, love, and the American Dream.",
+    "inStock": true,
+    "specifications": {
+      "Author": "F. Scott Fitzgerald",
+      "Pages": "180",
+      "Publisher": "Penguin Classics",
+      "Language": "English",
+      "Format": "Paperback"
+    }
+  },
+  {
+    "id": 12,
+    "name": "Atomic Habits - James Clear",
+    "category": "Books",
+    "price": 16.99,
+    "originalPrice": 28.00,
+    "rating": 4.9,
+    "reviews": 12456,
+    "image": "https://via.placeholder.com/300x300?text=Atomic+Habits",
+    "description": "Transform your life with tiny habits that deliver remarkable results.",
+    "inStock": true,
+    "specifications": {
+      "Author": "James Clear",
+      "Pages": "320",
+      "Publisher": "Penguin",
+      "Language": "English",
+      "Format": "Hardcover"
+    }
+  },
+  {
+    "id": 13,
+    "name": "PlayStation 5",
+    "category": "Gaming",
+    "price": 499.99,
+    "originalPrice": 599.99,
+    "rating": 4.7,
+    "reviews": 8934,
+    "image": "https://via.placeholder.com/300x300?text=PlayStation+5",
+    "description": "Next-generation gaming console with ultra-fast SSD and 4K capability.",
+    "inStock": true,
+    "specifications": {
+      "Processor": "Custom 8-core AMD",
+      "RAM": "16GB",
+      "Storage": "825GB SSD",
+      "Resolution": "4K up to 120Hz",
+      "Format": "Disc or Digital"
+    }
+  },
+  {
+    "id": 14,
+    "name": "Xbox Series X",
+    "category": "Gaming",
+    "price": 499.99,
+    "originalPrice": 599.99,
+    "rating": 4.7,
+    "reviews": 7821,
+    "image": "https://via.placeholder.com/300x300?text=Xbox+Series+X",
+    "description": "Most powerful gaming console with incredible performance and Game Pass.",
+    "inStock": true,
+    "specifications": {
+      "Processor": "Custom 8-core AMD",
+      "RAM": "16GB",
+      "Storage": "1TB SSD",
+      "Resolution": "4K up to 120Hz",
+      "Service": "Xbox Game Pass"
+    }
+  },
+  {
+    "id": 15,
+    "name": "Logitech MX Master 3S",
+    "category": "Electronics",
+    "price": 99.99,
+    "originalPrice": 129.99,
+    "rating": 4.8,
+    "reviews": 3456,
+    "image": "https://via.placeholder.com/300x300?text=Logitech+Mouse",
+    "description": "Advanced wireless mouse with precision tracking and customizable buttons.",
+    "inStock": true,
+    "specifications": {
+      "Type": "Wireless",
+      "Buttons": "8",
+      "DPI": "8000",
+      "Battery": "70 days",
+      "Connectivity": "Bluetooth + USB"
+    }
+  },
+  {
+    "id": 16,
+    "name": "Mechanical Gaming Keyboard RGB",
+    "category": "Gaming",
+    "price": 129.99,
+    "originalPrice": 179.99,
+    "rating": 4.6,
+    "reviews": 2345,
+    "image": "https://via.placeholder.com/300x300?text=Gaming+Keyboard",
+    "description": "Premium mechanical keyboard with customizable RGB lighting and mechanical switches.",
+    "inStock": true,
+    "specifications": {
+      "Type": "Mechanical",
+      "Switches": "Cherry MX",
+      "Layout": "Full Size",
+      "Lighting": "RGB",
+      "Connection": "USB-C"
+    }
+  },
+  {
+    "id": 17,
+    "name": "Dyson V15 Vacuum",
+    "category": "Home Appliances",
+    "price": 649.99,
+    "originalPrice": 899.99,
+    "rating": 4.8,
+    "reviews": 1876,
+    "image": "https://via.placeholder.com/300x300?text=Dyson+Vacuum",
+    "description": "Cordless vacuum with laser dust detection and powerful suction.",
+    "inStock": true,
+    "specifications": {
+      "Type": "Cordless",
+      "Battery": "60 minutes",
+      "Power": "515 AW",
+      "Weight": "3.5kg",
+      "Features": "Laser Detection"
+    }
+  },
+  {
+    "id": 18,
+    "name": "Instant Pot Duo Plus",
+    "category": "Home Appliances",
+    "price": 89.99,
+    "originalPrice": 129.99,
+    "rating": 4.7,
+    "reviews": 4123,
+    "image": "https://via.placeholder.com/300x300?text=Instant+Pot",
+    "description": "7-in-1 electric pressure cooker with 15 smart programs.",
+    "inStock": true,
+    "specifications": {
+      "Capacity": "6 Quarts",
+      "Programs": "15",
+      "Pressure": "Up to 13 psi",
+      "Heating": "3D Heating Element",
+      "Warranty": "3 Years"
+    }
+  },
+  {
+    "id": 19,
+    "name": "Skincare Set - Anti-Aging",
+    "category": "Beauty",
+    "price": 59.99,
+    "originalPrice": 89.99,
+    "rating": 4.6,
+    "reviews": 2234,
+    "image": "https://via.placeholder.com/300x300?text=Skincare+Set",
+    "description": "Complete anti-aging skincare set with serum, moisturizer, and sunscreen.",
+    "inStock": true,
+    "specifications": {
+      "Items": "3 pieces",
+      "Type": "Skincare",
+      "Ingredients": "Natural",
+      "SkinType": "All Types",
+      "Volume": "50ml each"
+    }
+  },
+  {
+    "id": 20,
+    "name": "Yoga Mat Premium",
+    "category": "Sports",
+    "price": 34.99,
+    "originalPrice": 49.99,
+    "rating": 4.7,
+    "reviews": 1562,
+    "image": "https://via.placeholder.com/300x300?text=Yoga+Mat",
+    "description": "Non-slip yoga mat with carrying strap and premium cushioning.",
+    "inStock": true,
+    "specifications": {
+      "Thickness": "6mm",
+      "Length": "183cm",
+      "Material": "TPE",
+      "Color": "Purple",
+      "Weight": "600g"
+    }
+  }
+]

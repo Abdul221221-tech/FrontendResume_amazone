@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Support & Information - Amazon Clone</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div class="loading-screen">
+    <div class="loader"></div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <div class="header-top">
+      <div class="container flex-between">
+        <div class="flex gap-3">
+          <span class="header-top-link" onclick="showDeliveryLocation()" style="cursor: pointer;">
+            <i class="fas fa-map-marker-alt"></i> <span id="delivery-location">Deliver to United States</span>
+          </span>
+          <span class="header-top-link">EN</span>
+        </div>
+        <div class="flex gap-3">
+          <a href="account.html" class="header-top-link">Your Account</a>
+          <a href="orders.html" class="header-top-link">Returns & Orders</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="header-main container flex-between">
+      <a href="index.html" class="logo">
+        <i class="fas fa-shopping-cart"></i> Shop
+      </a>
+
+      <div class="search-box">
+        <input type="text" placeholder="Search for products...">
+        <button type="button"><i class="fas fa-search"></i></button>
+      </div>
+
+      <nav class="header-nav">
+        <button class="theme-toggle" title="Toggle dark mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        <a href="cart.html" class="header-link cart-icon">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="cart-count" style="display: none;">0</span>
+        </a>
+        <a href="wishlist.html" class="header-link">
+          <i class="fas fa-heart"></i>
+        </a>
+        <a href="login.html" class="header-link">
+          <i class="fas fa-user"></i>
+        </a>
+      </nav>
+
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="info-hero">
+      <h1>Support & Information</h1>
+      <p>Find help, policies, contact details, and project information in one place.</p>
+    </section>
+
+    <nav class="quick-links-grid" aria-label="Support quick links">
+      <a href="#help-center" class="quick-link-card"><i class="fas fa-circle-question"></i> Help Center</a>
+      <a href="#returns" class="quick-link-card"><i class="fas fa-rotate-left"></i> Returns</a>
+      <a href="#shipping" class="quick-link-card"><i class="fas fa-truck-fast"></i> Shipping Info</a>
+      <a href="#contact" class="quick-link-card"><i class="fas fa-envelope"></i> Contact Us</a>
+      <a href="#privacy" class="quick-link-card"><i class="fas fa-shield-alt"></i> Privacy Policy</a>
+      <a href="#terms" class="quick-link-card"><i class="fas fa-file-contract"></i> Terms of Service</a>
+      <a href="#careers" class="quick-link-card"><i class="fas fa-briefcase"></i> Careers</a>
+    </nav>
+
+    <section class="info-section" id="help-center">
+      <h2><i class="fas fa-circle-question"></i>Help Center</h2>
+      <p>This frontend demo supports product browsing, search, filters, cart, wishlist, login simulation, and order history using browser storage.</p>
+      <div class="info-card-grid">
+        <div class="info-card">
+          <h3>Shopping</h3>
+          <p>Use the products page to search, filter by category, sort items, and open product details.</p>
+        </div>
+        <div class="info-card">
+          <h3>Cart & Wishlist</h3>
+          <p>Cart and wishlist data are saved locally in your browser so they stay available after refresh.</p>
+        </div>
+        <div class="info-card">
+          <h3>Account</h3>
+          <p>Login and registration are demo flows. No real account or password is sent to a server.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="info-section" id="returns">
+      <h2><i class="fas fa-rotate-left"></i>Returns</h2>
+      <p>Returns are shown as part of this portfolio project experience. In a real ecommerce system, customers would request a return from the order details page.</p>
+      <ul class="info-list">
+        <li>Demo return window: 30 days from delivery.</li>
+        <li>Items should be unused and include original packaging.</li>
+        <li>Refund status would normally appear in Returns & Orders.</li>
+      </ul>
+    </section>
+
+    <section class="info-section" id="shipping">
+      <h2><i class="fas fa-truck-fast"></i>Shipping Info</h2>
+      <p>The shipping information below is sample content for the frontend demo.</p>
+      <div class="info-card-grid">
+        <div class="info-card">
+          <h3>Standard Delivery</h3>
+          <p>Estimated 3-5 business days after order confirmation.</p>
+        </div>
+        <div class="info-card">
+          <h3>Express Delivery</h3>
+          <p>Estimated 1-2 business days for eligible products and locations.</p>
+        </div>
+        <div class="info-card">
+          <h3>Free Shipping</h3>
+          <p>Sample free shipping promotion on orders above $50.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="info-section" id="contact">
+      <h2><i class="fas fa-envelope"></i>Contact Us</h2>
+      <p>For portfolio feedback, improvements, or collaboration ideas, use the contact options below.</p>
+      <div class="info-card-grid">
+        <div class="info-card">
+          <h3>Email</h3>
+          <p><a href="mailto:abdul.waheed@email.com">abdul.waheed@email.com</a></p>
+        </div>
+        <div class="info-card">
+          <h3>Availability</h3>
+          <p>Open for frontend project feedback, portfolio review, and collaboration.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="info-section" id="privacy">
+      <h2><i class="fas fa-shield-alt"></i>Privacy Policy</h2>
+      <p>This website is a frontend portfolio project. It does not use a backend database, payment processor, or real account authentication.</p>
+      <ul class="info-list">
+        <li>Cart, wishlist, theme, and demo account values are stored in browser localStorage.</li>
+        <li>No real payment information should be entered into this project.</li>
+        <li>External CDNs are used for fonts and icons.</li>
+      </ul>
+    </section>
+
+    <section class="info-section" id="terms">
+      <h2><i class="fas fa-file-contract"></i>Terms of Service</h2>
+      <p>This project is created for learning and portfolio demonstration. Product data, prices, shipping, returns, and user flows are sample content.</p>
+      <ul class="info-list">
+        <li>Purchases made here are simulated and do not create real orders.</li>
+        <li>Images and placeholder product details are used for demonstration.</li>
+        <li>The project should not be used as a live ecommerce store without backend, security, and payment integration.</li>
+      </ul>
+    </section>
+
+    <section class="info-section" id="careers">
+      <h2><i class="fas fa-briefcase"></i>Careers</h2>
+      <p>This is an individual portfolio project by Abdul Waheed, so there are no open company roles on this demo site.</p>
+      <p>If you are reviewing this project for an internship, role, or collaboration, please visit the About Developer page.</p>
+      <a href="about.html" class="btn btn-primary mt-2">About Developer</a>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-column">
+          <h4><i class="fas fa-shopping-cart"></i> Shop</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="cart.html">Cart</a></li>
+            <li><a href="wishlist.html">Wishlist</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>Customer Service</h4>
+          <ul>
+            <li><a href="info.html#help-center">Help Center</a></li>
+            <li><a href="info.html#returns">Returns</a></li>
+            <li><a href="info.html#shipping">Shipping Info</a></li>
+            <li><a href="info.html#contact">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>About Us</h4>
+          <ul>
+            <li><a href="about.html">About Developer</a></li>
+            <li><a href="info.html#privacy">Privacy Policy</a></li>
+            <li><a href="info.html#terms">Terms of Service</a></li>
+            <li><a href="info.html#careers">Careers</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>Follow Us</h4>
+          <div class="social-links">
+            <a href="https://github.com" target="_blank" title="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="https://linkedin.com" target="_blank" title="LinkedIn">
+              <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="https://twitter.com" target="_blank" title="Twitter">
+              <i class="fab fa-twitter"></i>
+            </a>
+            <a href="mailto:your.email@example.com" title="Email">
+              <i class="fas fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-credit">Designed & Developed by Abdul Waheed</div>
+        <p>&copy; 2026 Abdul Waheed. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

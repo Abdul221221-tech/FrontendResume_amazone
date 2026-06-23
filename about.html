@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - Developer Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div class="loading-screen">
+    <div class="loader"></div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <!-- Top Bar -->
+    <div class="header-top">
+      <div class="container flex-between">
+        <div class="flex gap-3">
+          <span class="header-top-link" onclick="showDeliveryLocation()" style="cursor: pointer;">
+            <i class="fas fa-map-marker-alt"></i> <span id="delivery-location">Deliver to United States</span>
+          </span>
+          <span class="header-top-link">EN</span>
+        </div>
+        <div class="flex gap-3">
+          <a href="account.html" class="header-top-link">Your Account</a>
+          <a href="orders.html" class="header-top-link">Returns & Orders</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Header -->
+    <div class="header-main container flex-between">
+      <a href="index.html" class="logo">
+        <i class="fas fa-shopping-cart"></i> Shop
+      </a>
+
+      <!-- Search Box -->
+      <div class="search-box">
+        <input type="text" placeholder="Search for products...">
+        <button type="button"><i class="fas fa-search"></i></button>
+      </div>
+
+      <!-- Navigation -->
+      <nav class="header-nav">
+        <button class="theme-toggle" title="Toggle dark mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        <a href="cart.html" class="header-link cart-icon">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="cart-count" style="display: none;">0</span>
+        </a>
+        <a href="wishlist.html" class="header-link">
+          <i class="fas fa-heart"></i>
+        </a>
+        <a href="login.html" class="header-link">
+          <i class="fas fa-user"></i>
+        </a>
+      </nav>
+
+      <!-- Hamburger Menu -->
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- About Hero -->
+  <div class="about-hero">
+    <div class="container">
+      <h1>Meet Abdul Waheed</h1>
+      <p>Full Stack & AI Developer | B.Tech CSE (AI & ML) Student</p>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main class="container" style="padding: 50px 0;">
+    <!-- Profile Section -->
+    <section class="profile-section">
+      <div class="profile-image">
+        <i class="fas fa-user"></i>
+      </div>
+      <div class="profile-info">
+        <h2>Abdul Waheed</h2>
+        <p><strong>Role:</strong> B.Tech Student in Computer Science & Engineering (AI & ML Specialization)</p>
+        <p><strong>Passion:</strong> Building innovative web applications and AI-powered solutions that solve real-world problems.</p>
+        
+        <p style="line-height: 1.8; color: var(--text-light);">
+          I am a passionate developer with a strong foundation in web development and artificial intelligence. 
+          With expertise in HTML, CSS, JavaScript, Python, and C++, I strive to create seamless user experiences 
+          and robust backend solutions. I believe in writing clean, maintainable code and continuously learning new technologies.
+        </p>
+
+        <p style="margin-top: 20px;">
+          <strong>Career Objective:</strong> To leverage my technical skills and passion for innovation to develop 
+          cutting-edge web applications and AI solutions that make a meaningful impact in the technology industry.
+        </p>
+
+        <div style="margin-top: 20px;">
+          <a href="#" class="btn btn-primary" style="margin-right: 10px; margin-bottom: 10px;">
+            <i class="fas fa-download"></i> Download Resume
+          </a>
+          <a href="#contact" class="btn btn-secondary">
+            <i class="fas fa-envelope"></i> Get in Touch
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills-section">
+      <h2 class="section-title">Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <div class="skill-icon">
+            <i class="fab fa-html5"></i>
+          </div>
+          <div class="skill-name">HTML5</div>
+          <p style="font-size: 12px; color: var(--text-light); margin-top: 8px;">Semantic markup and accessibility</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">
+            <i class="fab fa-css3-alt"></i>
+          </div>
+          <div class="skill-name">CSS3</div>
+          <p style="font-size: 12px; color: var(--text-light); margin-top: 8px;">Responsive design & animations</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">
+            <i class="fab fa-js-square"></i>
+          </div>
+          <div class="skill-name">JavaScript</div>
+          <p style="font-size: 12px; color: var(--text-light); margin-top: 8px;">ES6+, DOM manipulation, async</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">
+            <i class="fab fa-python"></i>
+          </div>
+          <div class="skill-name">Python</div>
+          <p style="font-size: 12px; color: var(--text-light); margin-top: 8px;">Data science & machine learning</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">
+            <i class="fas fa-database"></i>
+          </div>
+          <div class="skill-name">C++</div>
+          <p style="font-size: 12px; color: var(--text-light); margin-top: 8px;">OOP & competitive programming</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">
+            <i class="fas fa-brain"></i>
+          </div>
+          <div class="skill-name">AI & ML</div>
+          <p style="font-size: 12px; color: var(--text-light); margin-top: 8px;">Neural networks & algorithms</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">
+            <i class="fas fa-mobile-alt"></i>
+          </div>
+          <div class="skill-name">Responsive Design</div>
+          <p style="font-size: 12px; color: var(--text-light); margin-top: 8px;">Mobile-first approach</p>
+        </div>
+
+        <div class="skill-card">
+          <div class="skill-icon">
+            <i class="fas fa-code"></i>
+          </div>
+          <div class="skill-name">Version Control</div>
+          <p style="font-size: 12px; color: var(--text-light); margin-top: 8px;">Git & GitHub collaboration</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section style="margin-bottom: 60px;">
+      <h2 class="section-title">Featured Projects</h2>
+      <div class="products-grid">
+        <div class="skill-card">
+          <h3 style="margin-bottom: 10px; font-weight: bold;">Amazon Clone E-commerce</h3>
+          <p style="color: var(--text-light); margin-bottom: 15px; font-size: 13px;">
+            Full-featured e-commerce platform with shopping cart, wishlist, filtering, and dark mode. Built with vanilla HTML, CSS, and JavaScript.
+          </p>
+          <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+            <span style="background-color: var(--accent-orange); color: white; padding: 4px 8px; border-radius: 4px; font-size: 11px;">HTML5</span>
+            <span style="background-color: var(--accent-orange); color: white; padding: 4px 8px; border-radius: 4px; font-size: 11px;">CSS3</span>
+            <span style="background-color: var(--accent-orange); color: white; padding: 4px 8px; border-radius: 4px; font-size: 11px;">JavaScript</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3 style="margin-bottom: 10px; font-weight: bold;">Task Management App</h3>
+          <p style="color: var(--text-light); margin-bottom: 15px; font-size: 13px;">
+            Interactive todo application with local storage, categories, and real-time updates. Features drag-and-drop functionality.
+          </p>
+          <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+            <span style="background-color: var(--accent-orange); color: white; padding: 4px 8px; border-radius: 4px; font-size: 11px;">JavaScript</span>
+            <span style="background-color: var(--accent-orange); color: white; padding: 4px 8px; border-radius: 4px; font-size: 11px;">CSS3</span>
+            <span style="background-color: var(--accent-orange); color: white; padding: 4px 8px; border-radius: 4px; font-size: 11px;">LocalStorage</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3 style="margin-bottom: 10px; font-weight: bold;">Weather Dashboard</h3>
+          <p style="color: var(--text-light); margin-bottom: 15px; font-size: 13px;">
+            Real-time weather application with API integration, location detection, and weather forecasting. Responsive design.
+          </p>
+          <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+            <span style="background-color: var(--accent-orange); color: white; padding: 4px 8px; border-radius: 4px; font-size: 11px;">API</span>
+            <span style="background-color: var(--accent-orange); color: white; padding: 4px 8px; border-radius: 4px; font-size: 11px;">JSON</span>
+            <span style="background-color: var(--accent-orange); color: white; padding: 4px 8px; border-radius: 4px; font-size: 11px;">Geolocation</span>
+          </div>
+        </div>
+
+        <div class="skill-card">
+          <h3 style="margin-bottom: 10px; font-weight: bold;">Machine Learning Model</h3>
+          <p style="color: var(--text-light); margin-bottom: 15px; font-size: 13px;">
+            Neural network implementation for image classification. Trained on large datasets with optimization techniques.
+          </p>
+          <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+            <span style="background-color: var(--accent-orange); color: white; padding: 4px 8px; border-radius: 4px; font-size: 11px;">Python</span>
+            <span style="background-color: var(--accent-orange); color: white; padding: 4px 8px; border-radius: 4px; font-size: 11px;">TensorFlow</span>
+            <span style="background-color: var(--accent-orange); color: white; padding: 4px 8px; border-radius: 4px; font-size: 11px;">AI/ML</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section style="margin-bottom: 60px;">
+      <h2 class="section-title">Education</h2>
+      <div style="background-color: white; border: 1px solid var(--border-color); border-radius: 8px; padding: 30px; box-shadow: var(--shadow);">
+        <h3 style="margin-bottom: 10px; font-weight: bold; font-size: 18px;">
+          <i class="fas fa-graduation-cap" style="color: var(--accent-orange); margin-right: 10px;"></i>
+          Bachelor of Technology (B.Tech)
+        </h3>
+        <p style="color: var(--text-light); margin-bottom: 10px;">
+          <strong>Specialization:</strong> Computer Science & Engineering (AI & ML)
+        </p>
+        <p style="color: var(--text-light); margin-bottom: 20px;">
+          <strong>Current Status:</strong> Final Year Student
+        </p>
+        <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+          <span style="background-color: #ecf0f1; padding: 8px 12px; border-radius: 4px; font-size: 13px;">Data Structures</span>
+          <span style="background-color: #ecf0f1; padding: 8px 12px; border-radius: 4px; font-size: 13px;">Algorithms</span>
+          <span style="background-color: #ecf0f1; padding: 8px 12px; border-radius: 4px; font-size: 13px;">Web Development</span>
+          <span style="background-color: #ecf0f1; padding: 8px 12px; border-radius: 4px; font-size: 13px;">Machine Learning</span>
+          <span style="background-color: #ecf0f1; padding: 8px 12px; border-radius: 4px; font-size: 13px;">Deep Learning</span>
+          <span style="background-color: #ecf0f1; padding: 8px 12px; border-radius: 4px; font-size: 13px;">Database Management</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" style="background-color: var(--primary-dark); color: white; padding: 50px 30px; border-radius: 8px; text-align: center;">
+      <h2 style="margin-bottom: 30px; font-size: 28px;">Let's Get in Touch</h2>
+      <p style="margin-bottom: 30px; font-size: 16px; color: #bbb;">
+        I'm always open to new opportunities and collaborations. Feel free to reach out!
+      </p>
+      
+      <div style="display: flex; justify-content: center; gap: 30px; margin-bottom: 30px; flex-wrap: wrap;">
+        <div>
+          <i class="fas fa-envelope" style="font-size: 24px; color: var(--accent-orange); margin-bottom: 10px; display: block;"></i>
+          <p style="font-size: 14px; color: #bbb;">abdul.waheed@email.com</p>
+        </div>
+        <div>
+          <i class="fas fa-phone" style="font-size: 24px; color: var(--accent-orange); margin-bottom: 10px; display: block;"></i>
+          <p style="font-size: 14px; color: #bbb;">+1 (234) 567-8900</p>
+        </div>
+        <div>
+          <i class="fas fa-map-marker-alt" style="font-size: 24px; color: var(--accent-orange); margin-bottom: 10px; display: block;"></i>
+          <p style="font-size: 14px; color: #bbb;">United States</p>
+        </div>
+      </div>
+
+      <div style="display: flex; justify-content: center; gap: 20px; margin-bottom: 20px;">
+        <a href="https://github.com" target="_blank" style="color: white; font-size: 24px; transition: color 0.3s ease;">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://linkedin.com" target="_blank" style="color: white; font-size: 24px; transition: color 0.3s ease;">
+          <i class="fab fa-linkedin"></i>
+        </a>
+        <a href="https://twitter.com" target="_blank" style="color: white; font-size: 24px; transition: color 0.3s ease;">
+          <i class="fab fa-twitter"></i>
+        </a>
+        <a href="mailto:abdul.waheed@email.com" style="color: white; font-size: 24px; transition: color 0.3s ease;">
+          <i class="fas fa-envelope"></i>
+        </a>
+      </div>
+
+      <a href="#contact" class="btn btn-secondary" style="background-color: var(--accent-orange); border-color: var(--accent-orange); color: white;">
+        Send Me an Email
+      </a>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-column">
+          <h4><i class="fas fa-shopping-cart"></i> Shop</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="cart.html">Cart</a></li>
+            <li><a href="wishlist.html">Wishlist</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>Customer Service</h4>
+          <ul>
+            <li><a href="info.html#help-center">Help Center</a></li>
+            <li><a href="info.html#returns">Returns</a></li>
+            <li><a href="info.html#shipping">Shipping Info</a></li>
+            <li><a href="info.html#contact">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>About Us</h4>
+          <ul>
+            <li><a href="about.html">About Developer</a></li>
+            <li><a href="info.html#privacy">Privacy Policy</a></li>
+            <li><a href="info.html#terms">Terms of Service</a></li>
+            <li><a href="info.html#careers">Careers</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>Follow Us</h4>
+          <div class="social-links">
+            <a href="https://github.com" target="_blank" title="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="https://linkedin.com" target="_blank" title="LinkedIn">
+              <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="https://twitter.com" target="_blank" title="Twitter">
+              <i class="fab fa-twitter"></i>
+            </a>
+            <a href="mailto:your.email@example.com" title="Email">
+              <i class="fas fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-credit">Designed & Developed by Abdul Waheed</div>
+        <p>© 2026 Abdul Waheed. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="js/app.js"></script>
+</body>
+</html>

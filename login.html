@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Amazon Clone</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Loading Screen -->
+  <div class="loading-screen">
+    <div class="loader"></div>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <!-- Top Bar -->
+    <div class="header-top">
+      <div class="container flex-between">
+        <div class="flex gap-3">
+          <span class="header-top-link" onclick="showDeliveryLocation()" style="cursor: pointer;">
+            <i class="fas fa-map-marker-alt"></i> <span id="delivery-location">Deliver to United States</span>
+          </span>
+          <span class="header-top-link">EN</span>
+        </div>
+        <div class="flex gap-3">
+          <a href="account.html" class="header-top-link">Your Account</a>
+          <a href="orders.html" class="header-top-link">Returns & Orders</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Header -->
+    <div class="header-main container flex-between">
+      <a href="index.html" class="logo">
+        <i class="fas fa-shopping-cart"></i> Shop
+      </a>
+
+      <!-- Search Box -->
+      <div class="search-box">
+        <input type="text" placeholder="Search for products...">
+        <button type="button"><i class="fas fa-search"></i></button>
+      </div>
+
+      <!-- Navigation -->
+      <nav class="header-nav">
+        <button class="theme-toggle" title="Toggle dark mode">
+          <i class="fas fa-moon"></i>
+        </button>
+        <a href="cart.html" class="header-link cart-icon">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="cart-count" style="display: none;">0</span>
+        </a>
+        <a href="wishlist.html" class="header-link">
+          <i class="fas fa-heart"></i>
+        </a>
+        <a href="login.html" class="header-link">
+          <i class="fas fa-user"></i>
+        </a>
+      </nav>
+
+      <!-- Hamburger Menu -->
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </header>
+
+  <!-- Login Container -->
+  <main class="container" style="padding: 60px 0;">
+    <div style="max-width: 500px; margin: 0 auto;">
+      <!-- Login Box -->
+      <div style="background-color: white; border: 1px solid var(--border-color); border-radius: 8px; padding: 40px; box-shadow: var(--shadow);">
+        <div style="text-align: center; margin-bottom: 30px;">
+          <h1 style="font-size: 28px; margin-bottom: 10px;">Sign In</h1>
+          <p style="color: var(--text-light);">Welcome back! Sign in to your account</p>
+        </div>
+
+        <!-- Login Form -->
+        <form id="login-form" style="display: none;">
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" placeholder="Enter your email" required>
+          </div>
+
+          <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" id="password" placeholder="Enter your password" required>
+          </div>
+
+          <div style="display: flex; justify-content: space-between; margin-bottom: 20px; font-size: 14px;">
+            <label style="display: flex; align-items: center; gap: 5px;">
+              <input type="checkbox" id="remember-me">
+              <span>Remember me</span>
+            </label>
+            <a href="#" style="color: var(--accent-orange); text-decoration: none;">Forgot password?</a>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width: 100%; margin-bottom: 15px;">
+            Sign In
+          </button>
+        </form>
+
+        <!-- Demo Sign In (No validation) -->
+        <button type="button" class="btn btn-primary" style="width: 100%; margin-bottom: 15px;" onclick="demoSignIn()">
+          <i class="fas fa-sign-in-alt"></i> Sign In (Demo)
+        </button>
+
+        <!-- Divider -->
+        <div style="text-align: center; margin-bottom: 20px; color: var(--text-light);">
+          or
+        </div>
+
+        <!-- Social Login -->
+        <button type="button" class="btn btn-secondary" style="width: 100%; margin-bottom: 10px; display: flex; align-items: center; justify-content: center; gap: 10px;" onclick="demoGoogleSignIn()">
+          <i class="fab fa-google"></i> Sign in with Google
+        </button>
+
+        <button type="button" class="btn btn-secondary" style="width: 100%; margin-bottom: 20px; display: flex; align-items: center; justify-content: center; gap: 10px;" onclick="demoFacebookSignIn()">
+          <i class="fab fa-facebook"></i> Sign in with Facebook
+        </button>
+
+        <!-- Sign Up Link -->
+        <div style="text-align: center; padding-top: 20px; border-top: 1px solid var(--border-color);">
+          <p style="color: var(--text-light); margin-bottom: 10px;">Don't have an account?</p>
+          <a href="register.html" class="btn btn-secondary" style="width: 100%; text-align: center;">
+            Create Account
+          </a>
+        </div>
+      </div>
+
+      <!-- Security Info -->
+      <div style="background-color: #f9f9f9; border-radius: 8px; padding: 20px; margin-top: 30px; text-align: center; color: var(--text-light); font-size: 13px;">
+        <i class="fas fa-lock" style="color: #27ae60; margin-right: 8px;"></i>
+        <span>Your account is secure and encrypted. We never share your information.</span>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-column">
+          <h4><i class="fas fa-shopping-cart"></i> Shop</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="cart.html">Cart</a></li>
+            <li><a href="wishlist.html">Wishlist</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>Customer Service</h4>
+          <ul>
+            <li><a href="info.html#help-center">Help Center</a></li>
+            <li><a href="info.html#returns">Returns</a></li>
+            <li><a href="info.html#shipping">Shipping Info</a></li>
+            <li><a href="info.html#contact">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>About Us</h4>
+          <ul>
+            <li><a href="about.html">About Developer</a></li>
+            <li><a href="info.html#privacy">Privacy Policy</a></li>
+            <li><a href="info.html#terms">Terms of Service</a></li>
+            <li><a href="info.html#careers">Careers</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-column">
+          <h4>Follow Us</h4>
+          <div class="social-links">
+            <a href="https://github.com" target="_blank" title="GitHub">
+              <i class="fab fa-github"></i>
+            </a>
+            <a href="https://linkedin.com" target="_blank" title="LinkedIn">
+              <i class="fab fa-linkedin"></i>
+            </a>
+            <a href="https://twitter.com" target="_blank" title="Twitter">
+              <i class="fab fa-twitter"></i>
+            </a>
+            <a href="mailto:your.email@example.com" title="Email">
+              <i class="fas fa-envelope"></i>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-credit">Designed & Developed by Abdul Waheed</div>
+        <p>© 2026 Abdul Waheed. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="js/app.js"></script>
+  <script>
+    // Demo sign in
+    function demoSignIn() {
+      const email = document.getElementById('email').value;
+      const password = document.getElementById('password').value;
+
+      if (!email || !password) {
+        showToast('❌ Please enter email and password', 'error');
+        return;
+      }
+
+      if (!email.includes('@')) {
+        showToast('❌ Please enter a valid email', 'error');
+        return;
+      }
+
+      // Extract first name from email
+      const firstName = email.split('@')[0].charAt(0).toUpperCase() + email.split('@')[0].slice(1);
+      const lastName = 'User';
+
+      localStorage.setItem('userLoggedIn', 'true');
+      localStorage.setItem('userName', firstName + ' ' + lastName);
+      localStorage.setItem('userEmail', email);
+      localStorage.setItem('userFirstName', firstName);
+      localStorage.setItem('userLastName', lastName);
+      localStorage.setItem('userPhone', '');
+
+      showToast('✅ Login successful!', 'success');
+      setTimeout(() => {
+        window.location.href = 'index.html';
+      }, 1000);
+    }
+
+    // Demo Google sign in
+    function demoGoogleSignIn() {
+      localStorage.setItem('userLoggedIn', 'true');
+      localStorage.setItem('userName', 'John Doe');
+      localStorage.setItem('userEmail', 'john@gmail.com');
+      localStorage.setItem('userFirstName', 'John');
+      localStorage.setItem('userLastName', 'Doe');
+      localStorage.setItem('userPhone', '+1 (555) 123-4567');
+      showToast('✅ Google Sign In successful!', 'success');
+      setTimeout(() => {
+        window.location.href = 'index.html';
+      }, 1000);
+    }
+
+    // Demo Facebook sign in
+    function demoFacebookSignIn() {
+      localStorage.setItem('userLoggedIn', 'true');
+      localStorage.setItem('userName', 'Jane Smith');
+      localStorage.setItem('userEmail', 'jane@facebook.com');
+      localStorage.setItem('userFirstName', 'Jane');
+      localStorage.setItem('userLastName', 'Smith');
+      localStorage.setItem('userPhone', '+1 (555) 987-6543');
+      showToast('✅ Facebook Sign In successful!', 'success');
+      setTimeout(() => {
+        window.location.href = 'index.html';
+      }, 1000);
+    }
+
+    // Allow Enter key to login
+    document.addEventListener('DOMContentLoaded', () => {
+      const passwordInput = document.getElementById('password');
+      if (passwordInput) {
+        passwordInput.addEventListener('keypress', (e) => {
+          if (e.key === 'Enter') {
+            demoSignIn();
+          }
+        });
+      }
+    });
+  </script>
+</body>
+</html>
